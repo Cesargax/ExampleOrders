@@ -1,0 +1,6 @@
+Product.class
+com\example\orders\ExampleOrders.class
+com\example\orders\Order.class
+OrderRepository.class
+com\example\orders\IOrderRepository.class
+com\example\orders\OrderService.class
